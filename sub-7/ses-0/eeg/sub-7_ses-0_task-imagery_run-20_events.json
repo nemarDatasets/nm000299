@@ -21,5 +21,8 @@
 			"feet": "(Sensory-event, Experimental-stimulus, Visual-presentation), (Agent-action, (Imagine, Move, Foot))"
 		}
 	},
-	"Description": "Event annotations for imagery task (feet, left_hand, right_hand)."
+	"Description": "Event annotations for imagery task (feet, left_hand, right_hand).",
+	"StimulusPresentation": {
+		"StimulusType": "cue"
+	}
 }
