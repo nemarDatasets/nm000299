@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "WRCC2023_MI_C: Three-class motor imagery dataset from the World Robot Contest 2023 (MI-C)",
-  "description": "Three-class motor imagery (left hand, right hand, feet) EEG dataset from the MI-C track of the 2023 World Robot Contest BCI competition. It contains recordings from 8 participants, including 2 stroke patients, with 90 cue-based trials each, acquired with a 59-channel EEG system at 1000 Hz. This BIDS release was produced via MOABB from the original Harvard Dataverse deposit.",
-  "methods_description": "Cue-based, offline motor imagery paradigm with three classes (left hand, right hand, feet), 30 trials per class per subject. EEG was recorded with a Neuracle NeuSen W 64-channel wireless system (59 EEG channels used) at 1000 Hz, standard_1005 montage, 50 Hz line frequency. Each 4 s trial is exposed as a separate run.",
+  "description": "A three-class motor imagery EEG dataset from the 2023 World Robot Contest BCI competition (MI-C track). It includes recordings from 8 participants, two of whom are stroke patients, who imagined left-hand, right-hand, and feet movements across 90 cue-based trials each. Data were recorded at 1000 Hz from 59 EEG channels and re-released in BIDS format via MOABB.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen W 64-channel wireless system (59 EEG channels used) at 1000 Hz. Participants performed cue-based offline motor imagery of left hand, right hand, or feet, with 30 trials per class. Each trial spans 0 to 3.999 s and is stored as a separate run.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,7 +20,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "stroke"
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
       "term": "World Robot Contest"
@@ -59,15 +61,17 @@
     "eeg"
   ],
   "sizes": [
-    "1.59 GB (730 files)"
+    "2.23 GB (2170 files)"
   ],
   "formats": [
-    ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "96926288857c56fff7ebf514131aeffb1e1928b34a9eeabc9a758ed8332ac642"
+  "source_hash": "35fe30d50c72252a91ab564769697cd0c0abb1b3441a445ffb57039600466ef1"
 }
